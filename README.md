@@ -4,4 +4,4 @@
 
 線上使用：https://aileoyeh.github.io/automation-design-platform/
 
-影片教學 : https://youtu.be/jIOFBiZMOzE
+影片教學 : https://youtu.be/tquE1QlyVig
